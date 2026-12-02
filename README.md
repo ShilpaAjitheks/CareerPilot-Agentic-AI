@@ -14,6 +14,8 @@ A multi-agent, human-in-the-loop job-application assistant. CareerPilot reads yo
 
 ## Architecture
 
+![CareerPilot architecture](architecture.png)
+
 One LangGraph graph with a checkpointer, run in this order:
 
 1. Resume node: parse the PDF, index it in Chroma, build the skill list.
