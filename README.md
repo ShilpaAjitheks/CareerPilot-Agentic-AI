@@ -14,7 +14,7 @@ A multi-agent, human-in-the-loop job-application assistant. CareerPilot reads yo
 
 ## Architecture
 
-![CareerPilot architecture](CareerPilot – Architecture.png)
+![CareerPilot architecture](CareerPilot – Architecture)
 
 One LangGraph graph with a checkpointer, run in this order:
 
